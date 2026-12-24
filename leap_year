@@ -1,0 +1,7 @@
+year = int(input("enter number of days in year: "))
+if year==365:
+    print("year is not a leap year")
+elif year == 364:
+    print("year is a leap year")
+else:
+    print("invalid days")
